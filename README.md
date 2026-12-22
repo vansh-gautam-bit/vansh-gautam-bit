@@ -126,3 +126,15 @@ I enjoy experimenting with new ideas, building practical projects, and understan
   <br/>
   <strong>OUROBOROS.</strong> 🐍
 </p>
+
+---
+
+## 🐍 A Little Game Before You Go
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+</p>
+
+<p align="center">
+  <i>Watch the snake eat my contributions. Hopefully, it never runs out. 🐍</i>
+</p>
