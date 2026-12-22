@@ -1,201 +1,55 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ouroboros Vansh</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img
-    src="./assests/profile-hero.png"
-    alt="Vansh - AI Builder"
-    width="100%"
-  />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vansh-gautam-bit"><img src="https://www.gitskins.com/api/section/stats?username=vansh-gautam-bit&theme=github-dark&mode=dark" alt="vansh-gautam-bit's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=vansh-gautam-bit&theme=nightowl&hide_border=true&cache_seconds=86400" alt="vansh-gautam-bit's GitHub Streak" width="49%" />
 </p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=vansh-gautam-bit&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=vansh-gautam-bit&theme=github-dark&mode=dark" alt="Ouroboros Vansh's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=vansh-gautam-bit&theme=github-dark&mode=dark" alt="vansh-gautam-bit's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=vansh-gautam-bit&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vansh-gautam-bit&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=vansh-gautam-bit&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-# VANSH
-
-### `AI BUILDER` · `FULL-STACK DEVELOPER` · `CS STUDENT`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=00D9A5&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Turning+ideas+into+working+systems;Agents+%7C+RAG+%7C+LLMs+%7C+Full-Stack;Currently+building+and+learning+every+day." />
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vansh-gautam-bit)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/vansh-gautam-ouroboros/)
-[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:vansh.pku@gmail.com)
-
-</div>
-
----
-
-## `> whoami`
-
-```text
-Vansh
-├── 🎓 Computer Science Student
-├── 🤖 AI / LLM Builder
-├── ⚡ Full-Stack Developer
-├── 🧠 Learning: Agents • RAG • AI Systems
-└── 🚀 Currently: Building things and figuring out how to make them better
-```
-
-I like building **AI-powered products that actually do something useful.**
-
-I'm especially interested in the space where **AI meets real-world applications** —
-from intelligent agents and RAG systems to full-stack products with production-style
-backends and APIs.
-
-> **Build → Break → Debug → Learn → Ship → Repeat.**
-
----
-
-## `// current mission`
-
-```text
-╔════════════════════════════════════════════════════╗
-║                                                    ║
-║   [███████████████████████████████████░░░]  BUILD  ║
-║                                                    ║
-║   → AI Engineering                                 ║
-║   → Intelligent Agents                             ║
-║   → Full-Stack Systems                             ║
-║   → Production-ready APIs                          ║
-║   → Learning something new every day               ║
-║                                                    ║
-╚════════════════════════════════════════════════════╝
-```
-
----
-
-# ⚔️ Projects
-
-### 🥘 Kitchen2Company
-
-**AI-powered business launch assistant for food entrepreneurs in India.**
-
-Helps aspiring entrepreneurs understand business structures, registrations,
-compliance requirements and launch steps through a personalized AI consultation.
-
-**Built with:**
-
-`React` `TypeScript` `Supabase` `Edge Functions` `DeepSeek` `AI/ML API` `Bright Data` `native.builder`
-
-🔗 **Live:** https://alqqx4l4klbbm9eacngnbyxpf.nativelyai.app  
-🎥 **Demo:** https://youtu.be/dQrmNiAweWk  
-💻 **Repository:** https://github.com/vansh-gautam-bit/kitchen2company
-
----
-
-### 🎬 VibeSync Captioner
-
-**AI video captioning playground and submission hub.**
-
-A full-stack application that generates multiple styles of video captions
-and supports text-to-speech playback.
-
-**Built with:**
-
-`React` `TypeScript` `Vite` `Node.js` `Express` `Docker` `Google GenAI`
-
-💻 **Repository:** https://github.com/vansh-gautam-bit/vibesync-captioner
-
----
-
-### 📚 RAG Document Assistant
-
-**Retrieval-Augmented Generation application for interacting with documents.**
-
-Uses document chunking, embeddings and vector search to retrieve relevant
-information before generating responses.
-
-**Built with:**
-
-`Python` `LangChain` `ChromaDB` `Gemini Embeddings` `RAG`
-
----
-
-# 🧠 Tech Stack
-
-### AI / LLM
-
-<p align="left">
-<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB"/>
-<img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge&logoColor=00D9A5"/>
-<img src="https://img.shields.io/badge/LangGraph-111111?style=for-the-badge&logoColor=00D9A5"/>
-<img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge&logoColor=00D9A5"/>
-</p>
-
-### Backend
-
-<p align="left">
-<img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=009688"/>
-<img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js&logoColor=5FA04E"/>
-<img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=3ECF8E"/>
-<img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-</p>
-
-### Frontend
-
-<p align="left">
-<img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=646CFF"/>
-</p>
-
-### Database / Tools
-
-<p align="left">
-<img src="https://img.shields.io/badge/ChromaDB-111111?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032"/>
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-</p>
-
----
-
-# 🐍 Contribution.exe
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vansh-gautam-bit/vansh-gautam-bit/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
-
-</div>
-
----
-
-# 🎯 Things I'm Exploring
-
-```text
-01  →  AI Agents
-02  →  RAG & Retrieval Systems
-03  →  LLM Application Architecture
-04  →  Backend Engineering
-05  →  Full-Stack AI Products
-06  →  Machine Learning
-07  →  Finance + Technology
-```
-
----
-
-# 📡 Connect
-
-<div align="center">
-
-If you're building something interesting around **AI, agents, backend systems,
-or just want to talk tech — say hi.**
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vansh-gautam-bit)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/vansh-gautam-ouroboros/)
-[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:vansh.pku@gmail.com)
-
-<br><br>
-
-```text
-╭────────────────────────────────────────────╮
-│                                            │
-|    "The best way to learn is to build."    | 
-│                                            │
-╰────────────────────────────────────────────╯
-```
-
+  <!---->
 </div>
